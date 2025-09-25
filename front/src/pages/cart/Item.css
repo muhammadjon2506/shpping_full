@@ -1,0 +1,62 @@
+/* Item.css */
+.cart-item {
+  display: grid;
+  grid-template-columns: 70px 150px 1fr 120px 180px 120px 100px;
+  align-items: center;
+  padding: 0.8rem;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.2s ease;
+}
+
+.cart-item:hover {
+  background: #f1f5f9;
+}
+
+.cart-item img {
+  max-width: 80px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.cart-item .quantity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cart-item .quantity span {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.action {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.action.dec,
+.action.inc {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.action.dec:hover,
+.action.inc:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.action.delete {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.action.delete:hover {
+  background-color: #c82333;
+  transform: scale(1.05);
+}

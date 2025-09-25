@@ -1,0 +1,224 @@
+.home-page {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.welcome-section {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  width: 100%;
+}
+
+.welcome-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.welcome-section h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.user-info h2,
+.guest-info h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.user-info p,
+.guest-info p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-primary {
+  background: #ff6347;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #ff4500;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 99, 71, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #667eea;
+  transform: translateY(-2px);
+}
+
+
+
+/* Slider container */
+.slider-container {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  padding: 0 2rem;
+}
+
+/* Swiper specific styles */
+.home-swiper {
+  width: 100%;
+  height: 400px;
+  border-radius: 15px;
+}
+
+.home-swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-swiper .swiper-pagination-bullet {
+  background: #ff6347;
+  opacity: 0.7;
+}
+
+.home-swiper .swiper-pagination-bullet-active {
+  background: #ff6347;
+  opacity: 1;
+}
+
+.home-swiper .swiper-button-next,
+.home-swiper .swiper-button-prev {
+  color: #ff6347;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.home-swiper .swiper-button-next:after,
+.home-swiper .swiper-button-prev:after {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* Individual slide */
+.slide {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .slider-container {
+    max-width: 95%;
+    margin: 1rem auto;
+  }
+
+  .home-swiper {
+    height: 250px;
+  }
+
+  .slide img {
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .welcome-section {
+    padding: 2rem 0;
+  }
+
+  .welcome-section h1 {
+    font-size: 2rem;
+  }
+  
+  .user-info h2,
+  .guest-info h2 {
+    font-size: 1.5rem;
+  }
+  
+  .user-info p,
+  .guest-info p {
+    font-size: 1rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .btn {
+    width: 200px;
+  }
+
+  .home-swiper .swiper-button-next,
+  .home-swiper .swiper-button-prev {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-swiper {
+    height: 200px;
+  }
+
+  .slide img {
+    height: 200px;
+  }
+
+  .welcome-section .container {
+    padding: 0 1rem;
+  }
+
+  .welcome-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}
+
